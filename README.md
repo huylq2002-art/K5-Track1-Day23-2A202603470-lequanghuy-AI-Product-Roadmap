@@ -99,16 +99,17 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 |---|---|
 | [`README.md`](README.md) | **Mục 1** của bài nộp: thông tin người nộp, sản phẩm, và mục lục |
 | [`ngay-23/`](ngay-23/) | Bài làm: **Nhiệm vụ 0–5** theo đúng thứ tự, cộng AI log |
+| [`nguon-p018/`](nguon-p018/) | Bản sao tài liệu nguồn dự án nhóm P-018 để đối chiếu số liệu ([xem mục lục](nguon-p018/README.md)) |
 | [`docs/`](docs/) | Hướng dẫn từng nhiệm vụ và bản mẫu |
 | [`scripts/`](scripts/) | `tinh_diem.py` tự tính điểm ưu tiên và chi phí mỗi việc; `kiem_nop_bai.py` tự kiểm trước khi nộp |
 | [RUBRIC.md](RUBRIC.md) · [SUBMISSION.md](SUBMISSION.md) · [CHECKPOINTS.md](CHECKPOINTS.md) | Thang 100 điểm · cách nộp · điểm tự kiểm từng chặng |
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Lê Quang Huy
+- Mã học viên: 2A202603470
+- Lớp: K5 Track 1
+- Sản phẩm AI: P-018 Onboarding Buddy, ứng dụng hội nhập nhân sự giúp HR xây lộ trình học Four C từ tài liệu nội bộ đã duyệt và hỗ trợ nhân viên mới tự học, làm quiz, hỏi đáp có trích dẫn đúng phân quyền.
 
 | Nhiệm vụ | File |
 |---|---|

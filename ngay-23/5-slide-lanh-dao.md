@@ -6,19 +6,19 @@
 
 | Ô | Nội dung |
 |---|---|
-| 1. Kết luận | <!-- Điền: một câu: làm gì, với ai, mục tiêu bằng số, ngày quyết định --> |
-| 2. Ba việc chính | <!-- Điền: Bây giờ: … · Tiếp theo: … · Sau này: … --> |
-| 3. Cần gì | <!-- Điền: người, tiền, dữ liệu, giờ của chuyên gia --> |
-| 4. Rủi ro lớn nhất | <!-- Điền: một rủi ro và cách kiểm chứng sớm --> |
-| 5. Khi nào xem lại | <!-- Điền: ngày 30/60/90 và khi có mô hình mới --> |
+| 1. Kết luận | Chạy thử P-018 Onboarding Buddy trả lời hỏi đáp từ nguồn HR duyệt cho 20–30 nhân viên mới trong 90 ngày; mục tiêu đạt ≥ 95% câu đúng có trích dẫn trên ≥ 500 ca, 0 ca rò rỉ quyền và ≥ 60 lượt đúng/tuần; ngày 90 quyết định mở rộng Mức 2 hoặc dừng. |
+| 2. Ba việc chính | Bây giờ: bộ đề 200 ca, ký PR-Q1, bảng đo chi phí và thử hỏi đáp Mức 0→1. Tiếp theo: ngày 90 chốt lên Mức 2 (biên 81%), sinh bài Four C và mua OCR. Sau này: chỉ xét Mức 3 hay lộ trình CV khi ≥ 3 phòng ban giữ biên ≥ 60%. |
+| 3. Cần gì | Nhân sự: 1 HR duyệt nguồn (~10 giờ/tuần), 1 kỹ sư AI và 1 phụ trách an toàn dữ liệu ký PR-Q1. Dữ liệu: kho Four C đã duyệt, bộ đề ≥ 500 ca. Ngân sách vận hành ước tính tối đa 3,4 triệu đồng cho 1.000 lượt thử (trần Mức 0: 3.400 đồng/lượt). |
+| 4. Rủi ro lớn nhất | Buddy trích nhầm tài liệu sai quyền hoặc bản cũ gây sai chính sách. Kiểm chứng sớm trên ≥ 500 ca trước Mức 1 và ≥ 1.000 ca trước Mức 2 (0 lỗi phân quyền); phát sinh ≥ 1 ca rò rỉ thì dừng mở rộng và lùi ngay về Mức 0. |
+| 5. Khi nào xem lại | Theo lịch: ngày 30 (bộ đề 200 ca, PR-Q1), ngày 60 (cổng Mức 1, báo sớm chi phí) và ngày 90 (chốt Mức 2 hay dừng). Theo sự kiện: rà soát ngay khi có mô hình mới, đổi giá API, nền tảng lớn ra tính năng tương tự hoặc có hạn tuân thủ mới. |
 
 ## B · Slide
 
-- Link hoặc file slide: <!-- Điền: đường dẫn Google Slides/Canva ở chế độ ai có link đều xem được, hoặc file trong repo, ví dụ ngay-23/slide-lanh-dao.pdf hoặc [Slide](slide-lanh-dao.pdf) -->
+- Link hoặc file slide: [Slide lãnh đạo P-018](slide-lanh-dao.pdf)
 
 ## C · Tập trả lời hai câu hỏi của lãnh đạo
 
 | Câu hỏi | Câu trả lời của tôi |
 |---|---|
-| Bao giờ xong? | <!-- Điền: ngày giao cho tầng Bây giờ, ngày ra quyết định cho tầng Tiếp theo, tầng Sau này chỉ nêu điều kiện --> |
-| Nếu sai thì sao? | <!-- Điền: điều kiện dừng, khi nào báo trước, mức lỗ tối đa --> |
+| Bao giờ xong? | Tầng Bây giờ có ngày giao cụ thể: ngày 60 bàn giao bộ đề chuẩn 200 ca, hồ sơ dữ liệu PR-Q1 đã ký, bảng đo chi phí thực và báo cáo cổng Mức 1; ngày 90 giao báo cáo tổng kết chạy thử Mức 1 trên 20–30 nhân viên mới. Với tầng Tiếp theo, ngày 90 là ngày ra quyết định có đầu tư lên Mức 2 (biên 81%), mở rộng sinh bài Four C và mua OCR hay không, chưa hứa ngày giao trước khi qua cổng. Tầng Sau này (Mức 3 và cá nhân hóa CV) không hẹn ngày mà chỉ mở ra xem xét khi Mức 2 giữ được biên ≥ 60% trên ≥ 3 phòng ban và 0 ca rò rỉ quyền. |
+| Nếu sai thì sao? | Ngày 60 sẽ báo trước ngay nếu cổng Mức 1 chưa qua hoặc chi phí thực đo vượt 2.200 đồng/lượt. Vào ngày 90, nếu tỷ lệ đúng có trích dẫn < 95% trên ≥ 500 ca, tỷ lệ tự xử lý không cần HR sửa < 40%, chi phí Mức 1 > 2.200 đồng/lượt hoặc có ≥ 1 ca rò rỉ tài liệu sai quyền, nhóm sẽ dừng mở rộng và lùi ngay về Mức 0 để sửa kho nguồn và quy trình duyệt. Mức lỗ tối đa được khoanh trong nhóm thử 20–30 nhân viên mới với tối đa 1.000 lượt hỏi đáp, tức trần khoảng 3,4 triệu đồng chi phí vận hành trực tiếp ước tính (theo Mức 0 là 3.400 đồng/lượt) cộng công sức chuẩn bị bộ đề trong 3 tháng. |

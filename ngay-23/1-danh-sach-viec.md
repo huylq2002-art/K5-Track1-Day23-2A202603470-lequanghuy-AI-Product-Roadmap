@@ -8,14 +8,14 @@ Mẫu câu: *Ta tin rằng [làm X] cho [ai] sẽ [đạt kết quả Y]. Ta bi�
 
 | # | Việc, cho ai | Kết quả muốn đạt | Giả thuyết: Ta tin rằng … sẽ … | Chỉ số, ngưỡng, ngày kiểm chứng |
 |---|---|---|---|---|
-| 1 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 2 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 3 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 4 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 5 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 6 | | | | |
-| 7 | | | | |
-| 8 | | | | |
+| 1 | Xây bộ đề chuẩn 200 ca hỏi đáp theo vị trí và 4 nhóm Four C cho HR và đội sản phẩm | Có thước đo đáng tin về độ đúng, trích dẫn và phân quyền trước khi mở tự động | Ta tin rằng việc xây bộ đề 200 ca sát tình huống hội nhập theo vị trí và Four C cho HR cùng đội sản phẩm sẽ giúp phát hiện sớm lỗi sai trích dẫn và lỗi phân quyền trước khi bật cho nhân viên mới. | Đủ ≥ 200 ca có đáp án chuẩn và nhãn quyền (gồm ≥ 40 ca ngoài phạm vi hoặc sai quyền); 2 HR chấm chéo khớp ≥ 90% trước ngày 30. |
+| 2 | Hoàn thiện hồ sơ phân loại rủi ro AI và ký duyệt chính sách dữ liệu PR-Q1 cho HR và bộ phận an toàn dữ liệu | Đủ căn cứ tuân thủ Luật Trí tuệ nhân tạo và quy định xử lý email, dữ liệu nhân viên thật trước khi thử nghiệm | Ta tin rằng việc chốt rõ người sở hữu dữ liệu, thời hạn lưu xóa và hồ sơ phân loại rủi ro cho HR cùng bộ phận an toàn dữ liệu sẽ giúp đợt chạy thử không bị dừng giữa chừng do thiếu phê duyệt. | 100% hạng mục bảng kiểm PR-Q1 và hồ sơ phân loại rủi ro (Điều 9, Điều 11) được ký duyệt; 0 vi phạm lưu dữ liệu nhạy cảm trước ngày 30. |
+| 3 | Nâng chất lượng hỏi đáp Onboarding Buddy có trích dẫn đúng phiên bản và từ chối ngoài phạm vi (PR-04, PR-12) cho nhân viên mới | Tăng số câu hỏi hội nhập được giải đáp đúng trong 3 phút mà không sai chính sách | Ta tin rằng việc buộc Buddy chỉ truy xuất từ tài liệu đã duyệt đúng phân quyền vị trí và bài học cho nhân viên mới sẽ giúp họ tự xử lý phần lớn câu hỏi lặp lại thay vì chờ HR trả lời thủ công. | Tỷ lệ trả lời đúng có trích dẫn hợp lệ ≥ 95% trên ≥ 500 ca (cao hơn nền 80% ở thresholds.yaml); 0 ca rò rỉ sai quyền trên ≥ 500 ca kiểm thử; thời gian trả lời ≤ 3 phút trước ngày 60. |
+| 4 | Tự động sinh nháp bài học Four C kèm quiz 5–7 câu và tái sử dụng bài đã duyệt (PR-06, PR-11) cho HR | Giảm thời gian HR chuẩn bị lộ trình hội nhập 1–30 ngày cho mỗi vị trí mới | Ta tin rằng việc ưu tiên tái sử dụng bài học đã duyệt và chỉ sinh bản nháp cho phần Four C còn thiếu cho HR sẽ giảm ít nhất 40% thời gian soạn giáo trình mà vẫn giữ chất lượng duyệt nguồn. | Thời gian HR duyệt xong lộ trình 1 vị trí giảm ≥ 40% so với soạn tay; ≥ 85% bài nháp cần sửa ≤ 2 lượt; quiz đủ 5–7 câu với ngưỡng đạt ≥ 70% trước ngày 180 (sau mốc duyệt tầng Tiếp theo ngày 90). |
+| 5 | Xây bảng theo dõi chất lượng, tỷ lệ chuyển HR và chi phí token theo đợt nhân viên mới cho quản lý sản phẩm và HR | Có số đo thực tế thay cho ước lượng kinh tế trước ngày quyết định mở rộng | Ta tin rằng việc ghi tự động token, thời gian HR duyệt, tỷ lệ chuyển HR và kết quả kiểm tra cho quản lý sản phẩm cùng HR sẽ giúp quyết định lên hay lùi mức dựa trên số thật thay vì phỏng đoán. | ≥ 98% lượt hỏi đáp thử nghiệm ghi đủ log token, trích dẫn và thời gian duyệt; báo cáo chi phí đợt thử đối chiếu lệch < 5% trước ngày 60. |
+| 6 | Tích hợp OCR trích xuất văn bản cho tài liệu nội bộ dạng bản scan PDF/ảnh (PR-02) cho HR | Nạp được tài liệu giấy hoặc PDF scan vào kho Four C mà HR không phải gõ tay lại | Ta tin rằng việc tích hợp dịch vụ OCR có sẵn cho HR khi tải lên bản scan sẽ tăng tỷ lệ tài liệu nạp thành công vào kho duyệt và giảm công nhập liệu. | ≥ 90% tài liệu scan tiếng Việt trích xuất tạo được tóm tắt dùng được; thời gian xử lý mỗi tệp < 60 giây trước ngày 180 (sau mốc duyệt ngày 90). |
+| 7 | Mở rộng cá nhân hóa lộ trình theo CV và gợi ý nguồn học bên ngoài (phần hoãn PR-18 theo DEC-054) cho HR và nhân viên mới | Rút ngắn thời gian học của nhân viên có kinh nghiệm bằng cách bỏ qua phần đã nắm | Ta tin rằng việc đọc CV đầu vào và gợi ý tài liệu bên ngoài cho nhân viên mới có kinh nghiệm sẽ giúp họ hoàn thành các bài bắt buộc sớm hơn khung chuẩn theo vị trí. | Tỷ lệ hoàn thành bài bắt buộc trong 15 ngày đầu tăng ≥ 15% so với nhóm dùng khung chuẩn; 0 trích dẫn ngoài danh sách miền cho phép trong 90 ngày đầu chạy thử sau khi được mở lại. |
+| 8 | Xây trợ lý Tutor giải đáp kiến thức chuyên môn chung ngoài tài liệu công ty (PR-10) cho nhân viên mới | Tăng tần suất nhân viên mới mở ứng dụng khi gặp vướng mắc kỹ thuật chung | Ta tin rằng việc thêm Tutor trả lời kiến thức chuyên môn mở rộng cho nhân viên mới sẽ kéo tần suất sử dụng ứng dụng hằng tuần tăng lên trong 30 ngày đầu. | Số lượt dùng Tutor đạt ≥ 3 lượt/người/tuần với điểm hữu ích ≥ 4,0/5 trong 90 ngày thử nghiệm. |
 | 9 | | | | |
 | 10 | | | | |
 
@@ -25,15 +25,15 @@ Cột **Điểm** và **Hạng** để trống: chạy `python3 scripts/tinh_die
 
 | # | Độ phủ (1–5) | Tác động (1–5) | Tự tin (0,5 / 0,8 / 1) | Công sức (1–5) | Sẵn sàng dữ liệu (0–1) | Sẵn sàng đánh giá (0–1) | Rủi ro bị nuốt (0–1) | Điểm | Hạng | Chọn | Lý do |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | | | | | | | | | | | |
-| 2 | | | | | | | | | | | |
-| 3 | | | | | | | | | | | |
-| 4 | | | | | | | | | | | |
-| 5 | | | | | | | | | | | |
-| 6 | | | | | | | | | | | |
-| 7 | | | | | | | | | | | |
-| 8 | | | | | | | | | | | |
+| 1 | 5 | 5 | 0,8 | 2 | 0,6 | 0,2 | 0,1 | 6,65 | 1 | Tự làm | Việc chìm bắt buộc mở khóa mọi cổng đánh giá; hiện mới có 10 ca ở golden_dataset.yaml nên sẵn sàng đánh giá chỉ 0,2; tình huống theo vị trí nội bộ khó bị nuốt (0,1). |
+| 2 | 5 | 5 | 0,8 | 2 | 0,4 | 0,3 | 0,1 | 6,41 | 2 | Tự làm | Hạn cứng tuân thủ vì PR-Q1 chưa chốt chủ sở hữu dữ liệu và Luật Trí tuệ nhân tạo yêu cầu phân loại rủi ro trước Mức 2; công sức nhỏ (2), quyết định quyền chạy thử người dùng thật. |
+| 3 | 5 | 5 | 0,5 | 3 | 0,7 | 0,2 | 0,3 | 2,57 | 4 | Tự làm | Luồng lõi tạo ra Sao Bắc Đẩu, gắn chặt kho tài liệu HR duyệt và phân quyền riêng (rủi ro bị nuốt 0,3). Xếp hạng 4 do chưa có số liệu pilot (tự tin 0,5, đánh giá 0,2) nhưng vẫn đưa vào tầng Bây giờ ngay sau khi xong #1, #2 và #5. |
+| 4 | 4 | 4 | 0,5 | 4 | 0,6 | 0,2 | 0,3 | 1,19 | 6 | Tự làm | Gắn khung Four C và nguyên tắc tái sử dụng bài đã duyệt (rủi ro bị nuốt 0,3), nhưng công sức lớn (4) và chưa đo thời gian HR duyệt thực tế nên để ở tầng Tiếp theo. |
+| 5 | 4 | 4 | 0,8 | 2 | 0,6 | 0,3 | 0,2 | 4,18 | 3 | Tự làm | Đã sẵn nền log `hr_copilot.turn_completed` và `/hr/audit` (sẵn sàng dữ liệu 0,6), công sức thấp (2); cần làm ngay ở tầng Bây giờ để có đơn giá thật thay thế ước lượng. |
+| 6 | 3 | 3 | 0,8 | 2 | 0,5 | 0,3 | 0,8 | 1,51 | 5 | Mua | Rủi ro bị nuốt cao (0,8) vì các API OCR tiếng Việt và mô hình đa phương thức làm sẵn khá tốt; không phải lợi thế riêng của P-018 nên mua tích hợp ở tầng Tiếp theo nếu tỷ lệ bản scan vượt 20%. |
+| 7 | 3 | 3 | 0,5 | 4 | 0,2 | 0,1 | 0,7 | 0,42 | 7 | Chờ | Sẵn sàng dữ liệu 0,2, đánh giá 0,1 và rủi ro bị nuốt 0,7; đã hoãn khỏi v1 theo DEC-054. Xem lại ngày 90 sau khi đo xong hiệu quả luồng tài liệu nội bộ và kiểm tra lại năng lực mô hình mới. |
+| 8 | 3 | 2 | 0,5 | 4 | 0,2 | 0,1 | 0,9 | 0,24 | 8 | Không làm | Rủi ro bị nuốt rất cao (0,9) vì mô hình miễn phí đã trả lời tốt kiến thức chuyên môn chung, khó kiểm soát độ đúng và đi lệch trọng tâm kho tài liệu HR duyệt; chốt bỏ để không đề xuất lại mỗi quý. |
 | 9 | | | | | | | | | | | |
 | 10 | | | | | | | | | | | |
 
-- Vì sao việc hạng 1 đứng đầu: <!-- Điền: 1–2 câu, dẫn về hệ số nào -->
+- Vì sao việc hạng 1 đứng đầu: Việc #1 (xây bộ đề chuẩn 200 ca) đứng đầu vì Độ phủ = 5, Tác động = 5, Tự tin = 0,8 trong khi Công sức chỉ = 2 và Rủi ro bị nuốt = 0,1 (bám sát tài liệu và phân quyền riêng của doanh nghiệp), vượt lên trên cả tính năng lõi hỏi đáp #3 (Công sức = 3, Tự tin = 0,5 do chưa chạy pilot). Điểm chỉ là mốc mở đầu: việc #3 vẫn nằm ở tầng Bây giờ ngay sau #1, #2 và #5 vì trực tiếp kiểm chứng giá trị Sao Bắc Đẩu.
